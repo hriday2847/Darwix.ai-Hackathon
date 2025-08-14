@@ -12,7 +12,7 @@ A revolutionary AI-powered tool that transforms harsh, critical code review feed
 - **Holistic Summary**: Generates encouraging overall feedback
 - **Beautiful Web Interface**: Modern, responsive UI for easy interaction
 - **RESTful API**: Programmatic access for integration
-- **Powered by Google Gemini**: Advanced AI for nuanced, empathetic responses
+- **Powered by Google Gemini**: Advanced AI for nuanced, empathetic 
 
 ## 🚀 Quick Start
 
@@ -292,4 +292,5 @@ This project is open source and available under the MIT License.
 ---
 
 **Remember: Every piece of feedback is an opportunity to grow. You're building great software!** 🚀
+
 # Darwix.ai-Hackathon
